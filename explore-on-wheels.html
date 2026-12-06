@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html data-theme="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Explore on Wheels – Stories Through AI</title>
+<meta content="Discover vehicles built for extraordinary journeys: adventure vehicles, luxury rides, classic legends and adventure bikes." name="description"/>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#3d2b3d;--bg2:#503950;--ink:#f3ebdd;--mute:#c4b9c4;--mint:#d9a7c5;--sun:#ff9085;--btn:#ff9085;--line:#674a68;--gold:#e89087;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{color-scheme:light;--bg:#f6f0e4;--bg2:#ebe2d0;--ink:#3d2b3d;--mute:#6b5a6b;--mint:#5f4460;--sun:#b86860;--line:#d3c7d3;--gold:#8a4e48}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Manrope,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header.top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{display:flex;align-items:center;gap:12px;font:700 20px Unbounded,sans-serif;text-decoration:none;letter-spacing:-.02em}.logo img{width:52px;height:52px;border-radius:50%}
+nav a{margin-left:22px;text-decoration:none;color:var(--mute);font-weight:500}
+nav a:hover{color:var(--ink)}
+nav a[aria-current="page"]{color:var(--ink);border-bottom:2px solid var(--gold);padding-bottom:2px}
+.tg{margin-left:22px;background:none;border:2px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer;font:500 14px Manrope,sans-serif}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--btn);color:#2a1e2a;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:none;border:2px solid var(--line);color:var(--ink);margin-left:10px}
+h2{font:700 clamp(26px,4vw,40px)/1.1 Unbounded,sans-serif;letter-spacing:-.03em;margin:0 0 10px}
+section{padding:56px 0}
+.sub{color:var(--mute);margin:0 0 30px;max-width:52ch}
+.nd{font:700 13px Unbounded,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sun);margin:0 0 12px}
+footer{padding:36px 0 50px;color:var(--mute);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.cta{background:linear-gradient(120deg,#5f4460,#3d2b3d);border:1px solid #674a68;border-radius:26px;padding:clamp(30px,6vw,64px);color:#fff}
+.cta p{max-width:44ch;color:#d4e6e4}
+.cta .btn.ghost{border-color:rgba(255,255,255,.45);color:#fff}
+
+/* scenes + photo layers (shared) */
+.bg{position:absolute;inset:0;z-index:-2}
+.bg>.scn,.bg>img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.bg>img{object-fit:cover}
+.dash{animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-56}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+@keyframes kb{from{transform:scale(1.14)}to{transform:scale(1)}}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:.9}50%{transform:translateY(8px);opacity:.4}}
+
+/* hero */
+.hero2{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:clamp(480px,76vh,680px);margin-top:4px;padding:0;border-radius:30px;overflow:hidden;border:1px solid var(--line);color:#fff;background:#271c27}
+.hero2 .bg{animation:kb 24s cubic-bezier(.2,.6,.2,1) both}
+.hero2::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,14,19,.9) 0%,rgba(3,14,19,.55) 48%,rgba(3,14,19,.05) 100%),linear-gradient(to top,rgba(3,14,19,.7),transparent 50%)}
+.hc{padding:clamp(26px,5.5vw,68px);padding-bottom:clamp(54px,8vw,92px);max-width:700px}
+.hc>*{animation:up 1s cubic-bezier(.2,.7,.2,1) both}
+.hc>:nth-child(2){animation-delay:.15s}.hc>:nth-child(3){animation-delay:.3s}.hc>:nth-child(4){animation-delay:.45s}
+.eye{display:inline-flex;align-items:center;gap:12px;margin:0 0 16px;font:700 12px Unbounded,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.hero2 .eye{color:#e89087}
+.eye::before{content:"";width:34px;height:2px;background:currentColor}
+.hero2 h1{margin:0 0 18px;font:700 clamp(32px,8.2vw,92px)/1 Unbounded,sans-serif;letter-spacing:-.04em;text-transform:uppercase;text-wrap:balance}
+.hero2 .lead{margin:0 0 30px;max-width:34ch;font-size:clamp(17px,2.2vw,22px);color:#e6efe9}
+.hero2 .btn{box-shadow:0 10px 28px rgba(255,129,96,.35)}
+.hero2 .btn.ghost{border-color:rgba(255,255,255,.5);color:#fff;box-shadow:none}
+.hero2 .btn.ghost:hover{border-color:#e89087}
+.acts{display:flex;flex-wrap:wrap;gap:12px}.acts .btn.ghost{margin-left:0}
+.scroll{position:absolute;right:clamp(20px,4vw,48px);bottom:26px;width:30px;height:48px;border:2px solid rgba(255,255,255,.55);border-radius:20px;display:block}
+.scroll::after{content:"";position:absolute;left:50%;top:9px;width:4px;height:9px;margin-left:-2px;border-radius:3px;background:#fff;animation:cue 2s ease-in-out infinite}
+
+/* category cards: photo on top, fading into the text below */
+.cg4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media (max-width:700px){.cg4{grid-template-columns:1fr}}
+.vc{position:relative;isolation:isolate;display:block;border-radius:24px;overflow:hidden;border:1px solid var(--line);color:#fff;background:#271c27;
+transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .45s}
+.vc .bg{position:relative;inset:auto;z-index:0;aspect-ratio:1.45;overflow:hidden}
+.vc .bg>.scn,.vc .bg>img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.vc .bg::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(7,29,39,0) 58%,rgba(7,29,39,.6) 86%,#271c27 100%)}
+.vc::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,#e89087,var(--btn));transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.vc:hover{transform:translateY(-6px);border-color:#e89087;box-shadow:0 24px 54px rgba(0,0,0,.42)}
+.vc:hover .bg>.scn,.vc:hover .bg>img{transform:scale(1.07)}
+.vc:hover::after{width:100%}
+.num{position:absolute;top:20px;left:22px;z-index:3;font:700 13px Unbounded,sans-serif;letter-spacing:.2em;color:#e89087;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.vb{position:relative;z-index:2;margin-top:-40px;padding:0 clamp(20px,3vw,30px) clamp(22px,3vw,30px)}
+.vb h3{margin:0 0 6px;font:700 clamp(21px,2.6vw,28px)/1.15 Unbounded,sans-serif;letter-spacing:-.025em}
+.vb p{margin:0 0 16px;color:#e0ebe6;max-width:40ch}
+.tags{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{font:600 13px Manrope,sans-serif;padding:5px 13px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);transition:border-color .3s,background .3s}
+.vc:hover .tags li{border-color:rgba(232,201,135,.7);background:rgba(232,201,135,.12)}
+.soon{display:inline-flex;align-items:center;gap:9px;font:700 12px Unbounded,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#e89087}
+.soon i{width:8px;height:8px;border-radius:50%;background:var(--btn);box-shadow:0 0 0 4px rgba(255,129,96,.25)}
+.pre{opacity:0}
+.pre.in{opacity:1;animation:up .85s cubic-bezier(.2,.7,.2,1) backwards}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pre{opacity:1}html{scroll-behavior:auto}}
+
+/* ride finder */
+.fd{background:linear-gradient(160deg,var(--bg2),var(--bg));border:1px solid var(--line);border-radius:28px;padding:clamp(22px,4.5vw,48px)}
+.fd h2{margin-bottom:8px}
+.fprog{display:flex;gap:8px;margin:22px 0 26px}
+.fprog i{flex:1;height:5px;border-radius:4px;background:var(--line);transition:background .3s}
+.fprog i.on{background:var(--gold)}
+.fq{margin:0 0 18px;font:700 clamp(20px,3vw,28px)/1.2 Unbounded,sans-serif;letter-spacing:-.02em}
+.fopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.fo{display:flex;align-items:center;gap:14px;text-align:left;padding:16px 18px;border-radius:18px;border:2px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);cursor:pointer;font:600 16px/1.3 Manrope,sans-serif;transition:transform .2s,border-color .2s,background .2s}
+.fo:hover{transform:translateY(-3px);border-color:var(--gold);background:rgba(232,201,135,.1)}
+.fo .em{font-size:28px;line-height:1}
+.fo small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.fback{margin-top:20px;background:none;border:0;color:var(--mute);cursor:pointer;font:600 14px Manrope,sans-serif;padding:6px 0}
+.fback:hover{color:var(--ink)}
+.fres{display:grid;gap:26px}
+.fhead{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.fbadge{font:700 12px Unbounded,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#1a121a;background:var(--gold);padding:6px 14px;border-radius:999px}
+.fres h3{margin:6px 0 0;font:700 clamp(26px,4.4vw,42px)/1.08 Unbounded,sans-serif;letter-spacing:-.03em}
+.fwhy{margin:0;max-width:60ch;color:var(--mute);font-size:18px}
+.fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.fbox{border:1px solid var(--line);border-radius:20px;padding:22px;background:rgba(255,255,255,.04)}
+.fbox h4{margin:0 0 12px;font:700 13px Unbounded,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.rt{margin:0 0 14px;padding-left:14px;border-left:3px solid var(--btn)}
+.rt b{display:block}.rt span{color:var(--mute);font-size:15px}
+.ck{list-style:none;margin:0;padding:0}
+.ck li{margin:0 0 9px}
+.ck label{display:flex;gap:11px;align-items:flex-start;cursor:pointer}
+.ck input{width:20px;height:20px;margin-top:3px;accent-color:var(--btn);flex:none}
+.ck input:checked+span{text-decoration:line-through;opacity:.55}
+.fact{display:flex;flex-wrap:wrap;gap:12px}
+.fact .btn{border:0;cursor:pointer;font:700 16px Manrope,sans-serif}
+.fact .btn.ghost{border:2px solid var(--line);background:none;margin-left:0}
+.fnote{margin:0;color:var(--mute);font-size:14px}
+a.soon{text-decoration:none;cursor:pointer}
+a.soon:hover{color:#fff}
+@media print{body *{visibility:hidden}#finder,#finder *{visibility:visible}#finder{position:absolute;left:0;top:0;width:100%}.fact,.fback,.fprog{display:none}.fd{border:0;background:#fff;color:#000}.fd *{color:#000!important}}
+</style>
+<link href="premium.css" rel="stylesheet"/>
+<link href="signature.css" rel="stylesheet"/>
+<link href="edition.css" rel="stylesheet"/><script defer="" src="edition.js"></script><style>.rv{opacity:1!important;transform:none!important}</style><link href="atelier.css" rel="stylesheet"/><link href="fieldwork.css" rel="stylesheet"/><link href="clarity.css" rel="stylesheet"/><script defer="" src="clarity.js"></script><link href="preferences.css" rel="stylesheet"/><script src="preferences-init.js"></script><script defer="" src="language-data.js"></script><script defer="" src="preferences.js"></script><link href="studio19.css" rel="stylesheet"/><link rel="stylesheet" href="atlas-chat.css"><script defer src="atlas-chat-config.js"></script><script defer src="atlas-chat.js"></script></head>
+<body class="edition-page" data-page="explore-on-wheels">
+<div class="wrap">
+<header class="sitebar"><div class="sitebar-inner"><a class="sitebrand" href="index.html"><img alt="" height="42" src="images/logo.webp" width="42"/><span>Stories Through AI</span></a><div aria-label="Language and appearance" class="preference-controls"><button aria-label="Switch language" aria-pressed="false" id="lang-switch" type="button">සිංහල</button><button aria-label="Switch to light mode" aria-pressed="false" id="theme-switch" type="button">☀ Light</button></div><button aria-controls="site-navigation" aria-expanded="false" class="site-menu" type="button">Menu ☰</button><nav aria-label="Main navigation" class="site-navigation" id="site-navigation"><a href="index.html">Home</a><details><summary>Watch videos</summary><div class="site-submenu"><a href="atlas.html#cinema">Film library</a><a href="atlas.html#latest">Latest videos</a><a href="atlas.html#videos">All travel videos</a></div></details><details><summary>Explore places</summary><div class="site-submenu"><a href="atlas.html#next">World map</a><a href="atlas.html#lanka">Explore Sri Lanka</a><a href="atlas.html#gallery">Travel photos</a><a href="atlas.html#pick">Vote for next trip</a></div></details><details><summary>Vehicles &amp; driving</summary><div class="site-submenu"><a href="explore-on-wheels.html">Vehicle collection</a><a href="authentic.html">3D vehicle collection</a><a href="immersive.html">Customize a 3D vehicle</a><a href="drive.html">Drive a vehicle</a><a href="expedition.html">Expedition challenges</a><a href="explore-on-wheels.html#finder">Find your vehicle</a></div></details><details><summary>Plan a trip</summary><div class="site-submenu"><a href="atlas.html#planner">Trip planner</a><a href="atlas.html#journey">Trip journey</a></div></details><details><summary>My explorer</summary><div class="site-submenu"><a href="atlas.html#dashboard">My dashboard</a><a href="atlas.html#passport">Digital passport</a><a href="club.html">Explorer club</a></div></details><a href="story.html">Stories</a></nav></div></header>
+<main id="top">
+<section aria-labelledby="h1" class="hero2" style="padding:0">
+<div class="bg"><svg aria-hidden="true" class="scn" focusable="false" preserveaspectratio="xMidYMid slice" viewbox="0 0 1000 560" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="whk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#071d27"></stop><stop offset=".38" stop-color="#0a4650"></stop><stop offset=".72" stop-color="#d9785a"></stop><stop offset="1" stop-color="#ffc58a"></stop></lineargradient><radialgradient id="whg"><stop offset="0" stop-color="#ffe3b8" stop-opacity=".55"></stop><stop offset="1" stop-color="#ffe3b8" stop-opacity="0"></stop></radialgradient><lineargradient id="whb" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffe6b0" stop-opacity=".95"></stop><stop offset="1" stop-color="#ffe6b0" stop-opacity="0"></stop></lineargradient></defs><rect fill="url(#whk)" height="560" width="1000"></rect><circle cx="475" cy="98" fill="#fff" opacity="0.31" r="1.3"></circle><circle cx="11" cy="56" fill="#fff" opacity="0.61" r="0.9"></circle><circle cx="691" cy="89" fill="#fff" opacity="0.55" r="1.2"></circle><circle cx="145" cy="65" fill="#fff" opacity="0.66" r="0.8"></circle><circle cx="59" cy="122" fill="#fff" opacity="0.56" r="0.7"></circle><circle cx="337" cy="60" fill="#fff" opacity="0.26" r="1.4"></circle><circle cx="61" cy="136" fill="#fff" opacity="0.29" r="1.1"></circle><circle cx="987" cy="141" fill="#fff" opacity="0.44" r="0.7"></circle><circle cx="135" cy="46" fill="#fff" opacity="0.32" r="1.2"></circle><circle cx="697" cy="8" fill="#fff" opacity="0.62" r="0.8"></circle><circle cx="401" cy="62" fill="#fff" opacity="0.46" r="1.2"></circle><circle cx="385" cy="5" fill="#fff" opacity="0.69" r="1.3"></circle><circle cx="976" cy="99" fill="#fff" opacity="0.41" r="1.0"></circle><circle cx="690" cy="100" fill="#fff" opacity="0.36" r="0.7"></circle><circle cx="363" cy="76" fill="#fff" opacity="0.48" r="1.4"></circle><circle cx="28" cy="122" fill="#fff" opacity="0.48" r="1.0"></circle><circle cx="222" cy="63" fill="#fff" opacity="0.60" r="1.0"></circle><circle cx="103" cy="82" fill="#fff" opacity="0.56" r="0.8"></circle><circle cx="37" cy="41" fill="#fff" opacity="0.54" r="0.9"></circle><circle cx="52" cy="68" fill="#fff" opacity="0.38" r="0.8"></circle><circle cx="476" cy="142" fill="#fff" opacity="0.68" r="1.1"></circle><circle cx="168" cy="137" fill="#fff" opacity="0.34" r="1.0"></circle><circle cx="749" cy="135" fill="#fff" opacity="0.37" r="0.6"></circle><circle cx="771" cy="51" fill="#fff" opacity="0.25" r="0.8"></circle><circle cx="40" cy="92" fill="#fff" opacity="0.70" r="1.6"></circle><circle cx="504" cy="4" fill="#fff" opacity="0.60" r="0.9"></circle><circle cx="720" cy="214" fill="url(#whg)" r="168"></circle><circle cx="720" cy="214" fill="#ffe3b8" opacity=".9" r="42"></circle><path d="M0 560 L0 140 L111 210 L222 175 L333 216 L444 161 L556 211 L667 173 L778 195 L889 137 L1000 234 L1000 560 Z" fill="#12515c" opacity=".85"></path><path d="M0 560 L0 216 L125 233 L250 216 L375 231 L500 207 L625 239 L750 200 L875 255 L1000 216 L1000 560 Z" fill="#0c3a44"></path><path d="M0 560 L0 263 L143 272 L286 255 L429 281 L571 251 L714 276 L857 263 L1000 276 L1000 560 Z" fill="#082a32"></path><rect fill="#0b3a40" height="272" width="1000" y="288"></rect><path d="M693 288 C672 337,480 393,240 560 L1160 560 C900 404,726 337,707 288Z" fill="#1d3a40"></path><path class="dash" d="M700 288 C698 337,690 393,720 560" fill="none" stroke="#ffe6b0" stroke-dasharray="12 16" stroke-opacity=".55" stroke-width="3"></path><g transform="translate(484 329) scale(1.85)"><ellipse cx="100" cy="77" fill="#000" opacity=".5" rx="108" ry="5"></ellipse><path d="M186 52 L486 18 L486 92Z" fill="url(#whb)"></path><path d="M10 62 L10 46 Q10 41 15 41 L32 39 L42 21 Q44 18 48 18 L120 18 Q124 18 126 21 L138 39 L172 42 Q184 44 189 53 L189 62Z" fill="#4a8f86"></path><rect fill="#4a8f86" height="4" rx="2" width="72" x="46" y="10"></rect><rect fill="#4a8f86" height="6" width="3" x="52" y="13"></rect><rect fill="#4a8f86" height="6" width="3" x="108" y="13"></rect><path d="M52 23 L116 23 L128 38 L42 38Z" fill="#ffb37a" opacity=".25"></path><path d="M15 41 L32 39 L42 21 Q44 18 48 18 L120 18 Q124 18 126 21 L138 39 L172 42 Q184 44 189 53" fill="none" stroke="#ffe2b0" stroke-opacity="1" stroke-width="2.2"></path><circle cx="48" cy="62" fill="#4a8f86" r="15"></circle><circle cx="152" cy="62" fill="#4a8f86" r="15"></circle><circle cx="48" cy="62" fill="#ffb37a" opacity=".95" r="6"></circle><circle cx="152" cy="62" fill="#ffb37a" opacity=".95" r="6"></circle><circle cx="188" cy="50" fill="#fff6d6" opacity=".35" r="9"></circle><circle cx="188" cy="50" fill="#fffbe8" r="4"></circle></g></svg><img alt="" decoding="async" fetchpriority="high" onerror="this.remove()" src="images/editorial/cruiser.webp" style="object-position:center 60%"/></div>
+<div class="hc">
+<p class="eye">Stories Through AI · Vehicles</p>
+<h1 id="h1">Explore on Wheels</h1>
+<p class="lead">Discover vehicles built for extraordinary journeys.</p>
+<div class="acts"><a class="btn" href="#categories">Choose your ride</a><a class="btn ghost" href="index.html">← Back to trips</a></div>
+</div>
+<a aria-label="Scroll to the vehicle categories" class="scroll" href="#categories"></a>
+</section>
+<section aria-labelledby="ch" id="categories">
+<div class="head">
+<p class="nd">Four ways to travel</p>
+<h2 id="ch">Choose your ride</h2>
+<p class="sub">From rugged expedition rigs to legendary classics and big-adventure bikes, pick the kind of machine that fits your next journey.</p>
+</div>
+<div class="cg4">
+<article class="vc" data-category="adventure" id="adventure">
+<div class="bg"><svg aria-hidden="true" class="scn" focusable="false" preserveaspectratio="xMidYMid slice" viewbox="0 0 800 520" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="cak" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0b2a2f"></stop><stop offset=".38" stop-color="#126a5c"></stop><stop offset=".72" stop-color="#7fcf9a"></stop><stop offset="1" stop-color="#f1e6a8"></stop></lineargradient><radialgradient id="cag"><stop offset="0" stop-color="#fff4c8" stop-opacity=".55"></stop><stop offset="1" stop-color="#fff4c8" stop-opacity="0"></stop></radialgradient><lineargradient id="cab" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffe6b0" stop-opacity=".95"></stop><stop offset="1" stop-color="#ffe6b0" stop-opacity="0"></stop></lineargradient></defs><rect fill="url(#cak)" height="520" width="800"></rect><circle cx="132" cy="64" fill="#fff" opacity="0.47" r="1.2"></circle><circle cx="173" cy="74" fill="#fff" opacity="0.48" r="1.4"></circle><circle cx="404" cy="22" fill="#fff" opacity="0.42" r="0.6"></circle><circle cx="468" cy="6" fill="#fff" opacity="0.35" r="1.4"></circle><circle cx="186" cy="4" fill="#fff" opacity="0.58" r="1.6"></circle><circle cx="700" cy="58" fill="#fff" opacity="0.40" r="0.6"></circle><circle cx="398" cy="11" fill="#fff" opacity="0.42" r="1.6"></circle><circle cx="124" cy="76" fill="#fff" opacity="0.67" r="0.7"></circle><circle cx="363" cy="52" fill="#fff" opacity="0.47" r="0.9"></circle><circle cx="150" cy="3" fill="#fff" opacity="0.36" r="1.5"></circle><circle cx="624" cy="20" fill="#fff" opacity="0.65" r="1.6"></circle><circle cx="604" cy="71" fill="#fff" opacity="0.58" r="1.2"></circle><circle cx="98" cy="45" fill="#fff" opacity="0.34" r="1.4"></circle><circle cx="739" cy="83" fill="#fff" opacity="0.41" r="1.0"></circle><circle cx="361" cy="36" fill="#fff" opacity="0.42" r="1.6"></circle><circle cx="21" cy="9" fill="#fff" opacity="0.70" r="1.3"></circle><circle cx="397" cy="46" fill="#fff" opacity="0.59" r="1.2"></circle><circle cx="178" cy="57" fill="#fff" opacity="0.53" r="1.2"></circle><circle cx="145" cy="16" fill="#fff" opacity="0.67" r="0.9"></circle><circle cx="277" cy="56" fill="#fff" opacity="0.30" r="0.9"></circle><circle cx="53" cy="76" fill="#fff" opacity="0.42" r="1.4"></circle><circle cx="547" cy="63" fill="#fff" opacity="0.68" r="1.5"></circle><circle cx="326" cy="92" fill="#fff" opacity="0.52" r="1.6"></circle><circle cx="707" cy="46" fill="#fff" opacity="0.36" r="1.0"></circle><circle cx="701" cy="15" fill="#fff" opacity="0.61" r="0.7"></circle><circle cx="619" cy="45" fill="#fff" opacity="0.27" r="1.4"></circle><circle cx="576" cy="118" fill="url(#cag)" r="156"></circle><circle cx="576" cy="118" fill="#fff4c8" opacity=".9" r="39"></circle><path d="M0 520 L0 81 L89 131 L178 72 L267 137 L356 91 L444 129 L533 46 L622 99 L711 55 L800 122 L800 520 Z" fill="#1b6b5d" opacity=".85"></path><path d="M0 520 L0 122 L100 134 L200 112 L300 141 L400 130 L500 157 L600 101 L700 139 L800 100 L800 520 Z" fill="#0f4d45"></path><path d="M0 520 L0 159 L114 178 L229 159 L343 172 L457 164 L571 176 L686 164 L800 173 L800 520 Z" fill="#0a3631"></path><rect fill="#0d4a40" height="332" width="800" y="188"></rect><path d="M513 188 C492 232,344 284,152 520 L888 520 C680 295,546 232,527 188Z" fill="#1d3a36"></path><path class="dash" d="M520 188 C518 232,512 284,536 520" fill="none" stroke="#ffe6b0" stroke-dasharray="12 16" stroke-opacity=".55" stroke-width="3"></path><g transform="translate(291 175) scale(1.15)"><ellipse cx="100" cy="76" fill="#d9ffe3" opacity=".18" rx="112" ry="9"></ellipse><ellipse cx="100" cy="77" fill="#000" opacity=".95" rx="108" ry="5"></ellipse><path d="M186 52 L486 18 L486 92Z" fill="url(#cab)"></path><path d="M10 62 L10 46 Q10 41 15 41 L32 39 L42 21 Q44 18 48 18 L120 18 Q124 18 126 21 L138 39 L172 42 Q184 44 189 53 L189 62Z" fill="#3f8f7f"></path><rect fill="#3f8f7f" height="4" rx="2" width="72" x="46" y="10"></rect><rect fill="#3f8f7f" height="6" width="3" x="52" y="13"></rect><rect fill="#3f8f7f" height="6" width="3" x="108" y="13"></rect><path d="M52 23 L116 23 L128 38 L42 38Z" fill="#bff2c8" opacity=".25"></path><path d="M15 41 L32 39 L42 21 Q44 18 48 18 L120 18 Q124 18 126 21 L138 39 L172 42 Q184 44 189 53" fill="none" stroke="#d9ffe3" stroke-opacity="1" stroke-width="2.2"></path><circle cx="48" cy="62" fill="#3f8f7f" r="15"></circle><circle cx="152" cy="62" fill="#3f8f7f" r="15"></circle><circle cx="48" cy="62" fill="#bff2c8" opacity=".95" r="6"></circle><circle cx="152" cy="62" fill="#bff2c8" opacity=".95" r="6"></circle><circle cx="188" cy="50" fill="#fff6d6" opacity=".35" r="9"></circle><circle cx="188" cy="50" fill="#fffbe8" r="4"></circle></g></svg><img alt="" decoding="async" loading="lazy" onerror="this.remove()" src="images/editorial/overland.webp" style="object-position:center 55%"/></div>
+<span class="num">01</span>
+<div class="vb">
+<h3>Adventure Vehicles</h3>
+<p>Built for trails, river crossings and the places where the road runs out.</p>
+<ul aria-label="Adventure Vehicles include" class="tags"><li>4x4 SUVs</li><li>Off-road vehicles</li><li>Expedition vehicles</li><li>Overland vehicles</li></ul>
+<a class="soon" data-pick="adventure" href="#finder"><i aria-hidden="true"></i>Plan a trip with this ride →</a>
+</div>
+</article>
+<article class="vc" data-category="luxury" id="luxury">
+<div class="bg"><svg aria-hidden="true" class="scn" focusable="false" preserveaspectratio="xMidYMid slice" viewbox="0 0 800 520" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="clk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0a0f24"></stop><stop offset=".38" stop-color="#1b2352"></stop><stop offset=".72" stop-color="#7b4a7a"></stop><stop offset="1" stop-color="#f0a96b"></stop></lineargradient><radialgradient id="clg"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".55"></stop><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"></stop></radialgradient><lineargradient id="clb" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffe6b0" stop-opacity=".95"></stop><stop offset="1" stop-color="#ffe6b0" stop-opacity="0"></stop></lineargradient></defs><rect fill="url(#clk)" height="520" width="800"></rect><circle cx="767" cy="13" fill="#fff" opacity="0.70" r="0.6"></circle><circle cx="147" cy="11" fill="#fff" opacity="0.41" r="1.3"></circle><circle cx="712" cy="22" fill="#fff" opacity="0.39" r="1.6"></circle><circle cx="481" cy="87" fill="#fff" opacity="0.67" r="1.3"></circle><circle cx="566" cy="5" fill="#fff" opacity="0.52" r="1.5"></circle><circle cx="249" cy="18" fill="#fff" opacity="0.51" r="1.4"></circle><circle cx="750" cy="72" fill="#fff" opacity="0.50" r="1.6"></circle><circle cx="559" cy="57" fill="#fff" opacity="0.68" r="0.9"></circle><circle cx="250" cy="73" fill="#fff" opacity="0.54" r="1.6"></circle><circle cx="114" cy="77" fill="#fff" opacity="0.33" r="1.3"></circle><circle cx="39" cy="50" fill="#fff" opacity="0.67" r="0.6"></circle><circle cx="405" cy="48" fill="#fff" opacity="0.55" r="1.0"></circle><circle cx="733" cy="29" fill="#fff" opacity="0.51" r="1.0"></circle><circle cx="238" cy="56" fill="#fff" opacity="0.45" r="1.1"></circle><circle cx="539" cy="49" fill="#fff" opacity="0.70" r="0.7"></circle><circle cx="285" cy="40" fill="#fff" opacity="0.67" r="1.0"></circle><circle cx="762" cy="48" fill="#fff" opacity="0.29" r="1.0"></circle><circle cx="716" cy="16" fill="#fff" opacity="0.41" r="1.1"></circle><circle cx="263" cy="33" fill="#fff" opacity="0.27" r="0.8"></circle><circle cx="428" cy="74" fill="#fff" opacity="0.34" r="1.2"></circle><circle cx="555" cy="5" fill="#fff" opacity="0.62" r="1.0"></circle><circle cx="737" cy="43" fill="#fff" opacity="0.47" r="1.4"></circle><circle cx="419" cy="55" fill="#fff" opacity="0.58" r="1.6"></circle><circle cx="378" cy="68" fill="#fff" opacity="0.41" r="1.2"></circle><circle cx="627" cy="77" fill="#fff" opacity="0.67" r="1.2"></circle><circle cx="15" cy="47" fill="#fff" opacity="0.40" r="1.2"></circle><circle cx="576" cy="118" fill="url(#clg)" r="156"></circle><circle cx="576" cy="118" fill="#ffd9a0" opacity=".9" r="39"></circle><path d="M0 520 L0 86 L89 112 L178 71 L267 132 L356 93 L444 100 L533 76 L622 139 L711 83 L800 133 L800 520 Z" fill="#2a2f63" opacity=".85"></path><path d="M0 520 L0 100 L100 158 L200 121 L300 160 L400 114 L500 157 L600 119 L700 141 L800 98 L800 520 Z" fill="#1a1f48"></path><path d="M0 520 L0 155 L114 183 L229 163 L343 172 L457 168 L571 181 L686 161 L800 178 L800 520 Z" fill="#10132e"></path><rect fill="#161c4e" height="332" width="800" y="188"></rect><path d="M513 188 C492 232,344 284,152 520 L888 520 C680 295,546 232,527 188Z" fill="#222a5c"></path><path class="dash" d="M520 188 C518 232,512 284,536 520" fill="none" stroke="#ffe6b0" stroke-dasharray="12 16" stroke-opacity=".55" stroke-width="3"></path><g transform="translate(291 175) scale(1.15)"><ellipse cx="100" cy="76" fill="#ffe2a6" opacity=".18" rx="112" ry="9"></ellipse><ellipse cx="100" cy="77" fill="#000" opacity=".95" rx="108" ry="5"></ellipse><path d="M190 50 L490 16 L490 90Z" fill="url(#clb)"></path><path d="M8 62 L10 48 Q12 41 26 39 L58 34 Q72 17 98 16 L130 16 Q148 19 160 34 L182 40 Q192 44 192 56 L192 62Z" fill="#5e64c4"></path><path d="M74 33 Q82 21 100 20 L128 20 Q140 22 150 33Z" fill="#e8c987" opacity=".22"></path><path d="M10 48 Q12 41 26 39 L58 34 Q72 17 98 16 L130 16 Q148 19 160 34 L182 40 Q192 44 192 56" fill="none" stroke="#ffe2a6" stroke-opacity="1" stroke-width="2.2"></path><path d="M18 51 L186 51" opacity=".6" stroke="#e8c987" stroke-width="1.2"></path><circle cx="48" cy="62" fill="#5e64c4" r="14"></circle><circle cx="154" cy="62" fill="#5e64c4" r="14"></circle><circle cx="48" cy="62" fill="#e8c987" opacity=".95" r="6"></circle><circle cx="154" cy="62" fill="#e8c987" opacity=".5" r="6"></circle><circle cx="188" cy="50" fill="#fff6d6" opacity=".35" r="9"></circle><circle cx="188" cy="50" fill="#fffbe8" r="4"></circle></g></svg></div>
+<span class="num">02</span>
+<div class="vb">
+<h3>Luxury Rides</h3>
+<p>Comfort, craftsmanship and quiet power for journeys made in style.</p>
+<ul aria-label="Luxury Rides include" class="tags"><li>Luxury SUVs</li><li>Premium cars</li><li>Luxury travel vehicles</li></ul>
+<a class="soon" data-pick="luxury" href="#finder"><i aria-hidden="true"></i>Plan a trip with this ride →</a>
+</div>
+</article>
+<article class="vc" data-category="classic" id="classic">
+<div class="bg"><svg aria-hidden="true" class="scn" focusable="false" preserveaspectratio="xMidYMid slice" viewbox="0 0 800 520" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="cck" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2a1608"></stop><stop offset=".38" stop-color="#7a3f17"></stop><stop offset=".72" stop-color="#d98a3a"></stop><stop offset="1" stop-color="#ffd488"></stop></lineargradient><radialgradient id="ccg"><stop offset="0" stop-color="#fff0c2" stop-opacity=".55"></stop><stop offset="1" stop-color="#fff0c2" stop-opacity="0"></stop></radialgradient><lineargradient id="ccb" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffe6b0" stop-opacity=".95"></stop><stop offset="1" stop-color="#ffe6b0" stop-opacity="0"></stop></lineargradient></defs><rect fill="url(#cck)" height="520" width="800"></rect><circle cx="740" cy="89" fill="#fff" opacity="0.29" r="1.5"></circle><circle cx="474" cy="40" fill="#fff" opacity="0.31" r="1.1"></circle><circle cx="154" cy="42" fill="#fff" opacity="0.45" r="0.8"></circle><circle cx="20" cy="8" fill="#fff" opacity="0.44" r="1.3"></circle><circle cx="410" cy="69" fill="#fff" opacity="0.28" r="1.0"></circle><circle cx="626" cy="55" fill="#fff" opacity="0.53" r="1.3"></circle><circle cx="777" cy="34" fill="#fff" opacity="0.42" r="1.4"></circle><circle cx="458" cy="62" fill="#fff" opacity="0.29" r="0.9"></circle><circle cx="379" cy="67" fill="#fff" opacity="0.45" r="1.2"></circle><circle cx="514" cy="17" fill="#fff" opacity="0.40" r="0.8"></circle><circle cx="653" cy="18" fill="#fff" opacity="0.29" r="0.7"></circle><circle cx="31" cy="26" fill="#fff" opacity="0.62" r="1.2"></circle><circle cx="265" cy="35" fill="#fff" opacity="0.39" r="0.9"></circle><circle cx="622" cy="51" fill="#fff" opacity="0.30" r="0.9"></circle><circle cx="627" cy="66" fill="#fff" opacity="0.36" r="1.4"></circle><circle cx="436" cy="86" fill="#fff" opacity="0.68" r="1.2"></circle><circle cx="134" cy="91" fill="#fff" opacity="0.44" r="0.7"></circle><circle cx="19" cy="76" fill="#fff" opacity="0.69" r="1.3"></circle><circle cx="644" cy="89" fill="#fff" opacity="0.69" r="1.1"></circle><circle cx="599" cy="32" fill="#fff" opacity="0.42" r="1.6"></circle><circle cx="155" cy="7" fill="#fff" opacity="0.34" r="1.1"></circle><circle cx="747" cy="89" fill="#fff" opacity="0.30" r="0.8"></circle><circle cx="423" cy="16" fill="#fff" opacity="0.62" r="1.1"></circle><circle cx="202" cy="39" fill="#fff" opacity="0.45" r="1.5"></circle><circle cx="274" cy="83" fill="#fff" opacity="0.65" r="1.4"></circle><circle cx="550" cy="39" fill="#fff" opacity="0.62" r="1.3"></circle><circle cx="576" cy="118" fill="url(#ccg)" r="156"></circle><circle cx="576" cy="118" fill="#fff0c2" opacity=".9" r="39"></circle><path d="M0 520 L0 60 L89 134 L178 79 L267 126 L356 53 L444 119 L533 65 L622 106 L711 89 L800 115 L800 520 Z" fill="#7a4a24" opacity=".85"></path><path d="M0 520 L0 119 L100 146 L200 101 L300 156 L400 97 L500 161 L600 111 L700 147 L800 123 L800 520 Z" fill="#4f2f16"></path><path d="M0 520 L0 160 L114 177 L229 162 L343 174 L457 169 L571 178 L686 156 L800 182 L800 520 Z" fill="#321c0c"></path><rect fill="#4a2a12" height="332" width="800" y="188"></rect><path d="M513 188 C492 232,344 284,152 520 L888 520 C680 295,546 232,527 188Z" fill="#3a2410"></path><path class="dash" d="M520 188 C518 232,512 284,536 520" fill="none" stroke="#ffe6b0" stroke-dasharray="12 16" stroke-opacity=".55" stroke-width="3"></path><g transform="translate(291 175) scale(1.15)"><ellipse cx="100" cy="76" fill="#ffe3a0" opacity=".18" rx="112" ry="9"></ellipse><ellipse cx="100" cy="77" fill="#000" opacity=".95" rx="108" ry="5"></ellipse><path d="M183 49 L483 15 L483 89Z" fill="url(#ccb)"></path><path d="M12 62 L12 38 L36 38 L42 20 L118 20 L122 38 L166 38 L186 44 L186 62Z" fill="#b9742f"></path><rect fill="#ffd488" height="13" opacity=".22" width="30" x="48" y="24"></rect><rect fill="#ffd488" height="13" opacity=".22" width="30" x="84" y="24"></rect><circle cx="154" cy="31" fill="#b9742f" r="7"></circle><path d="M12 38 L36 38 L42 20 L118 20 L122 38 L166 38 L186 44" fill="none" stroke="#ffe3a0" stroke-opacity="1" stroke-width="2.2"></path><circle cx="180" cy="49" fill="#ffd488" r="4"></circle><circle cx="50" cy="62" fill="#b9742f" r="15"></circle><circle cx="150" cy="62" fill="#b9742f" r="15"></circle><circle cx="50" cy="62" fill="#ffd488" opacity=".95" r="6"></circle><circle cx="150" cy="62" fill="#ffd488" opacity=".95" r="6"></circle><circle cx="188" cy="50" fill="#fff6d6" opacity=".35" r="9"></circle><circle cx="188" cy="50" fill="#fffbe8" r="4"></circle></g></svg></div>
+<span class="num">03</span>
+<div class="vb">
+<h3>Classic Legends</h3>
+<p>The icons that earned their reputation one hard mile at a time.</p>
+<ul aria-label="Classic Legends include" class="tags"><li>Classic Land Rover</li><li>Classic Toyota Land Cruiser</li><li>Legendary off-road vehicles</li><li>Vintage adventure vehicles</li></ul>
+<a class="soon" data-pick="classic" href="#finder"><i aria-hidden="true"></i>Plan a trip with this ride →</a>
+</div>
+</article>
+<article class="vc" data-category="bikes" id="bikes">
+<div class="bg"><svg aria-hidden="true" class="scn" focusable="false" preserveaspectratio="xMidYMid slice" viewbox="0 0 800 520" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="cbk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#10163a"></stop><stop offset=".38" stop-color="#2b2f7a"></stop><stop offset=".72" stop-color="#e0607a"></stop><stop offset="1" stop-color="#ffb36b"></stop></lineargradient><radialgradient id="cbg"><stop offset="0" stop-color="#ffe0a8" stop-opacity=".55"></stop><stop offset="1" stop-color="#ffe0a8" stop-opacity="0"></stop></radialgradient><lineargradient id="cbb" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffe6b0" stop-opacity=".95"></stop><stop offset="1" stop-color="#ffe6b0" stop-opacity="0"></stop></lineargradient></defs><rect fill="url(#cbk)" height="520" width="800"></rect><circle cx="570" cy="79" fill="#fff" opacity="0.70" r="0.8"></circle><circle cx="155" cy="63" fill="#fff" opacity="0.59" r="0.7"></circle><circle cx="121" cy="66" fill="#fff" opacity="0.59" r="1.3"></circle><circle cx="353" cy="81" fill="#fff" opacity="0.30" r="1.6"></circle><circle cx="414" cy="90" fill="#fff" opacity="0.45" r="1.3"></circle><circle cx="244" cy="89" fill="#fff" opacity="0.59" r="0.7"></circle><circle cx="675" cy="15" fill="#fff" opacity="0.39" r="0.9"></circle><circle cx="434" cy="34" fill="#fff" opacity="0.67" r="1.5"></circle><circle cx="253" cy="84" fill="#fff" opacity="0.29" r="0.7"></circle><circle cx="532" cy="75" fill="#fff" opacity="0.70" r="1.4"></circle><circle cx="688" cy="25" fill="#fff" opacity="0.67" r="1.3"></circle><circle cx="75" cy="46" fill="#fff" opacity="0.31" r="0.8"></circle><circle cx="384" cy="63" fill="#fff" opacity="0.31" r="1.6"></circle><circle cx="404" cy="93" fill="#fff" opacity="0.49" r="1.4"></circle><circle cx="194" cy="59" fill="#fff" opacity="0.54" r="0.9"></circle><circle cx="519" cy="37" fill="#fff" opacity="0.43" r="1.4"></circle><circle cx="375" cy="78" fill="#fff" opacity="0.33" r="0.9"></circle><circle cx="459" cy="41" fill="#fff" opacity="0.36" r="1.5"></circle><circle cx="297" cy="5" fill="#fff" opacity="0.39" r="1.1"></circle><circle cx="359" cy="71" fill="#fff" opacity="0.70" r="0.6"></circle><circle cx="569" cy="76" fill="#fff" opacity="0.51" r="1.1"></circle><circle cx="328" cy="37" fill="#fff" opacity="0.39" r="0.8"></circle><circle cx="235" cy="31" fill="#fff" opacity="0.61" r="1.5"></circle><circle cx="513" cy="2" fill="#fff" opacity="0.49" r="0.9"></circle><circle cx="554" cy="39" fill="#fff" opacity="0.66" r="1.2"></circle><circle cx="214" cy="36" fill="#fff" opacity="0.39" r="1.4"></circle><circle cx="576" cy="118" fill="url(#cbg)" r="156"></circle><circle cx="576" cy="118" fill="#ffe0a8" opacity=".9" r="39"></circle><path d="M0 520 L0 56 L89 126 L178 94 L267 123 L356 91 L444 108 L533 49 L622 120 L711 46 L800 135 L800 520 Z" fill="#3a3b86" opacity=".85"></path><path d="M0 520 L0 115 L100 158 L200 129 L300 138 L400 129 L500 135 L600 111 L700 142 L800 129 L800 520 Z" fill="#252766"></path><path d="M0 520 L0 154 L114 172 L229 167 L343 181 L457 167 L571 177 L686 168 L800 172 L800 520 Z" fill="#161848"></path><rect fill="#1a1e5e" height="332" width="800" y="188"></rect><path d="M513 188 C492 232,344 284,152 520 L888 520 C680 295,546 232,527 188Z" fill="#22265c"></path><path class="dash" d="M520 188 C518 232,512 284,536 520" fill="none" stroke="#ffe6b0" stroke-dasharray="12 16" stroke-opacity=".55" stroke-width="3"></path><g transform="translate(286 171) scale(1.2)"><ellipse cx="100" cy="76" fill="#ffd7a0" opacity=".18" rx="112" ry="9"></ellipse><ellipse cx="100" cy="77" fill="#000" opacity=".95" rx="108" ry="5"></ellipse><path d="M150 30 L450 -4 L450 70Z" fill="url(#cbb)"></path><g fill="none" stroke="#6b6fd6" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"><circle cx="40" cy="58" r="16"></circle><circle cx="160" cy="58" r="16"></circle><path d="M40 58 L66 40 L108 40 L124 58"></path><path d="M110 38 L132 24 L146 24"></path><path d="M132 26 L160 58"></path></g><path d="M62 38 Q78 28 104 32 L112 42 L58 44Z" fill="#6b6fd6"></path><rect fill="#6b6fd6" height="15" rx="4" width="26" x="78" y="42"></rect><circle cx="90" cy="9" fill="#6b6fd6" r="8"></circle><path d="M80 17 Q90 13 100 19 L118 25 L136 23 L138 28 L114 36 L98 38 L76 40Z" fill="#6b6fd6"></path><circle cx="40" cy="58" fill="#ffb36b" opacity=".5" r="5"></circle><circle cx="160" cy="58" fill="#ffb36b" opacity=".5" r="5"></circle><circle cx="148" cy="30" fill="#ffb36b" r="3.5"></circle><circle cx="148" cy="30" fill="#fff6d6" opacity=".35" r="9"></circle></g></svg><img alt="" decoding="async" loading="lazy" onerror="this.remove()" src="images/editorial/motorcycle.webp" style="object-position:center 55%"/></div>
+<span class="num">04</span>
+<div class="vb">
+<h3>Adventure Bikes</h3>
+<p>Two wheels, open skies and the freedom of the long road ahead.</p>
+<ul aria-label="Adventure Bikes include" class="tags"><li>Adventure motorcycles</li><li>Touring motorcycles</li><li>Dual-sport motorcycles</li></ul>
+<a class="soon" data-pick="bikes" href="#finder"><i aria-hidden="true"></i>Plan a trip with this ride →</a>
+</div>
+</article>
+</div>
+</section>
+<section id="garage"><span class="eyebrow">Your collection / 03</span><h2>Personal expedition garage</h2><p class="sub">Save the machines you would take on your next virtual road trip. Your collection stays on this device.</p><div class="premium-grid" id="garage-grid"></div><p aria-live="polite" class="premium-status" id="garage-status"></p></section><section aria-labelledby="fh" id="finder">
+<div class="fd">
+<p class="nd">Trip matchmaker</p>
+<h2 id="fh">Find the ride for your journey</h2>
+<p class="sub">Answer four quick questions. We’ll match you with a type of vehicle, suggest Sri Lankan routes for it, and hand you a packing checklist.</p>
+<div aria-live="polite" id="fapp"></div>
+</div>
+</section>
+<section>
+<div class="cta">
+<h2>More machines, more miles.</h2>
+<p>New vehicles and journeys arrive with every Stories Through AI vlog. Subscribe so you don’t miss the next one.</p>
+<a class="btn" href="https://www.youtube.com/@CeylonAI-e6l" rel="noopener" target="_blank">Subscribe on YouTube</a><a class="btn ghost" href="index.html">Back to home</a>
+</div>
+</section>
+<section style="max-width:1200px;margin:48px auto;padding:30px 5%;border:1px solid #88504b;border-radius:14px;background:#211c21;color:#f5f1e7"><p style="letter-spacing:.18em;color:#d4827a;font-size:12px">NEW / THE CONCEPT COLLECTION</p><h2 style="font:clamp(30px,5vw,56px) Georgia,serif;margin:12px 0">Seven ways to explore.</h2><p>Discover the new interactive fleet: Heritage 4x4, Summit 4x4, Overland Pickup, Grand Touring SUV, Electric Frontier, Trail Scout and Expedition Voyager. Choose a vehicle, change its finish and wheels, then take it into a virtual world.</p><a class="btn" href="immersive.html">Open the upgraded 3D garage</a><p style="font-size:12px;color:#b9c2b9">Original procedural concept models, not manufacturer-licensed replicas.</p></section>
+</main>
+<footer><span style="display:flex;align-items:center;gap:10px"><img alt="" height="32" src="images/logo.webp" style="border-radius:50%" width="32"/>© 2026 Stories Through AI</span><span>AI-generated travel vlogs</span></footer>
+</div>
+<script>
+(function(){
+
+if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+var els=[].slice.call(document.querySelectorAll("#categories .head,.vc,.cta"));
+els.forEach(function(e,i){e.classList.add("pre");if(e.classList.contains("vc"))e.style.animationDelay=((i-1)%2)*140+"ms"});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+els.forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){
+var app=document.getElementById("finder")&&document.getElementById("fapp");if(!app)return;
+var Q=[
+{q:"Where do you want to go?",o:[
+ {e:"⛰️",t:"Mountains & jungle",s:{adventure:3,bikes:2}},
+ {e:"🌊",t:"Beaches & coast",s:{classic:2,luxury:2,bikes:1}},
+ {e:"🏛️",t:"Cities & culture",s:{luxury:3,classic:1}},
+ {e:"🍃",t:"Tea country & hill roads",s:{bikes:3,classic:2}}]},
+{q:"Who is coming along?",o:[
+ {e:"🧍",t:"Just me",s:{bikes:3,adventure:1}},
+ {e:"👫",t:"Two of us",s:{classic:2,luxury:2,bikes:1}},
+ {e:"👨‍👩‍👧",t:"Family, 3 to 5",s:{luxury:2,adventure:2}},
+ {e:"🚐",t:"A big group",s:{adventure:3}}]},
+{q:"How long is the trip?",o:[
+ {e:"🌅",t:"A day or a weekend",s:{classic:2,bikes:2,luxury:1}},
+ {e:"🗓️",t:"3 to 5 days",s:{luxury:1,adventure:1,bikes:1,classic:1}},
+ {e:"🧭",t:"A week or more",s:{adventure:3,bikes:1}}]},
+{q:"What kind of traveller are you?",o:[
+ {e:"🔥",t:"Wild & adventurous",s:{adventure:3,bikes:2}},
+ {e:"🛋️",t:"Comfort first",s:{luxury:3}},
+ {e:"📻",t:"Old-school & nostalgic",s:{classic:3}},
+ {e:"🌬️",t:"Free as the wind",s:{bikes:3}}]}
+];
+var R={
+adventure:{n:"Adventure Vehicle",em:"🛻",why:"You want to go where the tarmac ends. A 4x4 or overland rig gives you ground clearance, space for gear and the confidence to keep going when the trail gets rough.",
+ routes:[["Knuckles Range trails","Forest tracks, waterfalls and village stops. Go dry-season and check conditions first."],["Yala and Kumana edge roads","Jungle safaris with a licensed guide, then camp-style stays nearby."],["Hill-country backroads","Kandy to Nuwara Eliya on quieter tracks, with tea estates all around."]],
+ pack:["Recovery straps and a tyre repair kit","Full-size spare and a tyre pump","Extra water and snacks","Offline maps downloaded","Torch or headlamp and a power bank","Rain jackets and dry bags","First-aid kit","Cash for remote villages"]},
+luxury:{n:"Luxury Ride",em:"🚘",why:"You travel for the experience, not the struggle. A premium SUV or car brings quiet comfort, smooth roads and room to enjoy every hour of the drive.",
+ routes:[["Colombo to Galle on the expressway","Fast and smooth, then a slow evening inside the Galle Fort."],["Cultural Triangle loop","Sigiriya, Dambulla and Kandy with comfortable stops between."],["Kandy to Nuwara Eliya","Winding scenic road, tea-country stays and cool mountain air."]],
+ pack:["Driver or chauffeur arranged ahead","Hotel bookings with parking confirmed","Sunglasses and a light cardigan for cool hills","Phone charger and car adapter","Playlist and podcasts downloaded","Small cash for expressway tolls and tips","Travel documents and insurance copies","A camera for golden-hour stops"]},
+classic:{n:"Classic Legend",em:"🚙",why:"You like journeys with a story. A classic Land Rover or Land Cruiser brings character, windows-down charm and a ride people will remember.",
+ routes:[["Kandy to Ella by road","Tea hills, misty viewpoints and plenty of photo stops."],["Galle to Mirissa coast road","Easy coastal cruising with beach cafes along the way."],["Nuwara Eliya loop","Colonial-era architecture that matches the car."]],
+ pack:["Spare fuses, bulbs and a basic tool kit","Engine oil and coolant top-up","Extra time, because classics set the pace","Warm layer for cold hill mornings","Towel and rain cover for open-top moments","Cash for roadside garages and tea stops","Camera or phone gimbal for rolling shots","Patience and a good story to tell"]},
+bikes:{n:"Adventure Bike",em:"🏍️",why:"You want the road, the wind and the smallest gap between you and the journey. An adventure or touring bike handles twisty hills and long open stretches.",
+ routes:[["Ella to Haputale to Wellawaya","Twisty hill roads with huge views. Start early to beat the fog."],["Kandy to Rangala","Mountain curves leading towards the Knuckles foothills."],["Southern coast run","Galle to Tangalle for ocean air and sunset stops."]],
+ pack:["Helmet, gloves and a riding jacket","Waterproof layer and boot covers","Soft saddlebags or a tail bag","Puncture kit and a small tool roll","Earplugs and a phone mount","Water bottle and snacks","Spare key and documents in a dry pouch","Daylight plan, because mountain roads get cold at dusk"]}
+};
+var a=[],step=0;
+function h(t){var d=document.createElement("div");d.innerHTML=t;return d.firstChild}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function ask(){
+ var q=Q[step],bar="";for(var i=0;i<Q.length;i++)bar+='<i class="'+(i<=step?"on":"")+'"></i>';
+ var o=q.o.map(function(x,i){return'<button type="button" class="fo" data-i="'+i+'"><span class="em" aria-hidden="true">'+x.e+'</span><span>'+esc(x.t)+'</span></button>'}).join("");
+ app.innerHTML='<div class="fprog" role="img" aria-label="Question '+(step+1)+' of '+Q.length+'">'+bar+'</div><p class="fq">'+esc(q.q)+'</p><div class="fopts">'+o+'</div>'+(step?'<button type="button" class="fback">← Back</button>':'');
+ [].forEach.call(app.querySelectorAll(".fo"),function(b){b.onclick=function(){a[step]=+b.getAttribute("data-i");if(step<Q.length-1){step++;ask()}else done()}});
+ var bk=app.querySelector(".fback");if(bk)bk.onclick=function(){step--;ask()};
+}
+function done(){
+ var sc={adventure:0,luxury:0,classic:0,bikes:0};
+ a.forEach(function(ai,qi){var s=Q[qi].o[ai].s;for(var k in s)sc[k]+=s[k]});
+ var best="adventure";for(var k in sc)if(sc[k]>sc[best])best=k;
+ show(best);
+}
+function show(k){
+ var r=R[k],ro=r.routes.map(function(x){return'<div class="rt"><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></div>'}).join("");
+ var ck=r.pack.map(function(x,i){return'<li><label><input type="checkbox"><span>'+esc(x)+'</span></label></li>'}).join("");
+ app.innerHTML='<div class="fres"><div><div class="fhead"><span class="fbadge">Your match</span></div><h3>'+r.em+' '+esc(r.n)+'</h3></div><p class="fwhy">'+esc(r.why)+'</p>'+
+ '<div class="fcols"><div class="fbox"><h4>Route ideas in Sri Lanka</h4>'+ro+'</div><div class="fbox"><h4>Packing checklist</h4><ul class="ck">'+ck+'</ul></div></div>'+
+ '<div class="fact"><button type="button" class="btn" id="fsh">Share on WhatsApp</button><button type="button" class="btn ghost" id="fcp">Copy link text</button><button type="button" class="btn ghost" id="fpr">Print checklist</button><button type="button" class="btn ghost" id="frs">Start over</button></div>'+
+ '<p class="fnote" id="fmsg"></p><p class="fnote">Route ideas are starting points. Check road, weather and park rules before you go, and use licensed guides in national parks.</p></div>';
+ var txt="My dream Sri Lanka trip needs a "+r.n+" "+r.em+" Find yours on Explore on Wheels by Stories Through AI: "+location.href.split("#")[0]+"#finder";
+ document.getElementById("fsh").onclick=function(){window.open("https://wa.me/?text="+encodeURIComponent(txt),"_blank","noopener")};
+ document.getElementById("fcp").onclick=function(){var m=document.getElementById("fmsg");try{navigator.clipboard.writeText(txt).then(function(){m.textContent="Copied. Paste it anywhere."},function(){m.textContent="Could not copy here. Use the WhatsApp button instead."})}catch(e){m.textContent="Could not copy here. Use the WhatsApp button instead."}};
+ document.getElementById("fpr").onclick=function(){window.print()};
+ document.getElementById("frs").onclick=function(){a=[];step=0;ask();app.scrollIntoView({behavior:"smooth",block:"start"})};
+ try{app.scrollIntoView({behavior:"smooth",block:"nearest"})}catch(e){}
+}
+[].forEach.call(document.querySelectorAll("[data-pick]"),function(l){l.addEventListener("click",function(){var c=l.getAttribute("data-pick");a=[];step=0;show(c)})});
+ask();
+})();
+</script>
+<script src="premium.js"></script></body>
+</html>

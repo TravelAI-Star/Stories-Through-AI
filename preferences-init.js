@@ -1,0 +1,1 @@
+(()=>{let p=new URLSearchParams(location.search),read=k=>{try{return localStorage.getItem(k)}catch{return null}},lang=p.get('lang')||read('stai-language')||'en',theme=p.get('theme')||read('stai-theme')||'dark';document.documentElement.lang=lang==='si'?'si':'en';document.documentElement.dataset.theme=theme==='light'?'light':'dark';})();
