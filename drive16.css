@@ -1,3 +1,40 @@
 .drive-stage{position:relative;overflow:hidden;background:#302630;min-height:280px}.drive-stage canvas{width:100%;height:clamp(330px,49vw,650px);touch-action:none;display:block}.drive-badge,#fullscreen,#drive-loading{position:absolute;z-index:2}.drive-badge{left:15px;top:15px;background:#221d26c9;color:#f2e6eb;padding:9px 13px;border-radius:5px;font-size:11px;letter-spacing:.14em}#fullscreen{right:12px;top:12px;background:#221d26d9;color:#f2e6eb;padding:8px 12px}#drive-loading{left:10%;right:10%;top:42%;background:#221d26e8;color:#f2e6eb;padding:16px;text-align:center}#drive-loading[hidden]{display:none}.drive-stage:fullscreen canvas{height:100vh;width:100vw}.drive-build{display:block;padding:12px 0;margin-top:8px;font-weight:600}.controls button{min-height:48px}.screen .hud{font-variant-numeric:tabular-nums}
 
 .screen:fullscreen{display:flex;flex-direction:column;background:#251d25}.screen:fullscreen .drive-stage{flex:1;min-height:0}.screen:fullscreen canvas{height:100%;width:100%}.screen:fullscreen .hud,.screen:fullscreen .controls{flex-shrink:0}.screen:fullscreen .hint{display:none}
+/* V21.1: touch controls, compact header, fullscreen fallback. */
+body[data-page=drive] .controls button{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;min-height:48px}
+body[data-page=drive] .controls button.is-held{background:var(--pref-accent,#e5a092);color:var(--pref-button-text,#251719)}
+body[data-page=drive] .screen{min-width:0}
+html.drive-expanded,html.drive-expanded body{overflow:hidden;overscroll-behavior:none}
+body[data-page=drive] .screen.drive-expanded{position:fixed;inset:0;z-index:10001;display:flex;flex-direction:column;width:100%;height:100%;height:100dvh;background:#251d25;border:0;border-radius:0;padding-bottom:env(safe-area-inset-bottom)}
+body[data-page=drive] .screen.drive-expanded .drive-stage,body[data-page=drive] .screen:fullscreen .drive-stage{flex:1 1 0;min-height:0}
+body[data-page=drive] .screen.drive-expanded canvas,body[data-page=drive] .screen:fullscreen canvas{width:100%;height:100%;min-height:0}
+body[data-page=drive] .screen.drive-expanded .hud,body[data-page=drive] .screen.drive-expanded .controls{flex:none}
+body[data-page=drive] .screen.drive-expanded .hint{display:none}
+html.drive-expanded #atlas-assistant{display:none!important}
+@media(max-width:800px),(pointer:coarse){
+ body[data-page=drive] .screen .controls{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:". gas ." "left brake right";gap:6px;padding:8px}
+ body[data-page=drive] .controls [data-key=gas]{grid-area:gas}
+ body[data-page=drive] .controls [data-key=brake]{grid-area:brake}
+ body[data-page=drive] .controls [data-key=left]{grid-area:left}
+ body[data-page=drive] .controls [data-key=right]{grid-area:right}
+ body[data-page=drive] .screen .controls button{padding:6px 4px;font-size:14px;min-height:48px}
+ body[data-page=drive] .screen .hud{padding:8px 4px;gap:4px;font-size:12px;text-align:center}
+ body[data-page=drive] .screen .hud small{font-size:10px}
+ body[data-page=drive] .screen .hud strong{font-size:18px}
+ body[data-page=drive] .drive-badge{left:8px;top:8px;padding:6px 8px;font-size:10px}
+ body[data-page=drive] #fullscreen{top:8px;right:8px;padding:6px 10px;font-size:13px;touch-action:manipulation}
+ body[data-page=drive] .drive-stage canvas{height:clamp(250px,80vw,440px)}
+ body[data-page=drive] .screen:fullscreen canvas,body[data-page=drive] .screen.drive-expanded canvas{height:100%}
+}
+@media(max-width:480px){
+ body[data-page=drive] .sitebar .sitebar-inner{padding:5px 10px;gap:4px}
+ body[data-page=drive] .sitebar .sitebrand{min-height:30px;padding:0;gap:6px;font-size:14px!important}
+ body[data-page=drive] .sitebar .sitebrand img{width:28px;height:28px}
+ body[data-page=drive] .sitebar .preference-controls button,body[data-page=drive] .sitebar .site-menu{min-height:38px;padding:5px 9px;font-size:12px}
+ body[data-page=drive] .intro{margin:10px 0 16px}
+ body[data-page=drive] main{padding-top:12px}
+}
+@media(max-height:480px) and (orientation:landscape){
+ body[data-page=drive] .screen:fullscreen .controls,body[data-page=drive] .screen.drive-expanded .controls{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"left brake gas right";padding:4px;gap:4px}
+}
